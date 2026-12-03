@@ -1,6 +1,11 @@
-# AlphaFold-initialized all-atom EDG reconstruction
+# AF-EDG: Guiding AF models using distance restraints
 
-This repository contains the MATLAB code and target configuration files used for the AF-EDG analyses reported in the manuscript.
+**[Read the manuscript (PDF)](paper/AF-EDG.pdf)**  
+Tomas M. Etlin and Abiy F. Tasissa · Department of Mathematics, Tufts University
+
+An AlphaFold model can capture the shape of a protein even when parts of it sit in a different position from the one observed in an experiment. We asked whether knowing some of the distances between atoms could guide the model toward that observed structure. In these benchmarks, we took the distances from known experimental structures so we could measure how closely the reconstruction recovered each target.
+
+This repository contains the [MATLAB reconstruction scripts](scripts/) and [target configurations](configs/) used in the manuscript.
 
 ## Software environment
 
